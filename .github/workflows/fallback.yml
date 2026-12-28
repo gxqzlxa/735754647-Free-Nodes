@@ -5,9 +5,9 @@ on:
     workflows: ["Build subscriptions (local)"]
     types: [completed]
   workflow_dispatch:
-  schedule:
-    # Safety net for a runner that disappears after the initial status check.
-    - cron: "*/10 * * * *"
+#  schedule:
+#     # Safety net for a runner that disappears after the initial status check.
+#     - cron: "*/10 * * * *"
 
 permissions:
   actions: write
