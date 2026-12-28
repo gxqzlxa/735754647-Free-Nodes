@@ -10,7 +10,7 @@
 # https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
 
 # 源:free18/v2ray.
-https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
+https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
 
 # 源:chengaopan/AutoMergePublicNodes.
 # https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/refs/heads/master/list.txt
