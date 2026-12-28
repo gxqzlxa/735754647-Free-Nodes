@@ -139,7 +139,7 @@ jobs:
           FETCH_WORKERS: "4"
           ALIYUN_FC_ENABLED: "0"
           MAX_NODES: "0"
-          MAX_OUTPUT_NODES: "150"
+          MAX_OUTPUT_NODES: "200"
           TCP_PREFILTER_ENABLED: "0"
           TCP_CONNECT_TIMEOUT_SECONDS: "3"
           TCP_CONNECT_ATTEMPTS: "2"
