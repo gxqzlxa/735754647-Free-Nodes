@@ -33,7 +33,7 @@ https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
 https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
 
 # 源:Pawdroid/Free-servers.
-# https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
 
 # 源:sunmiao4458/free-proxy-airport.
 https://raw.githubusercontent.com/sunmiao4458/free-proxy-airport/main/output/clash.yaml
