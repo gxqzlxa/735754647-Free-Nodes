@@ -44,11 +44,11 @@ https://raw.githubusercontent.com/sunmiao4458/free-proxy-airport/main/output/cla
 
 # 源:https://www.yudou99.com/.
 # Resolve the newest dated article and its subscription URL on every build.
-Yudou (latest article) | https://www.yudou99.com/
+# Yudou (latest article) | https://www.yudou99.com/
 
 # 源:https://www.cfmem.com/.
 # Fetch current Mihomo and V2Ray subscriptions from CFmem's public page.
-CFmem (public subscription) | https://www.cfmem.com/
+# CFmem (public subscription) | https://www.cfmem.com/
 
 # URLs containing private subscription keys belong in the GitHub Actions
 # SOURCE_URLS secret instead of this public file:
