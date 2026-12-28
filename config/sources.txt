@@ -22,7 +22,7 @@ https://raw.githubusercontent.com/free18/v2ray/refs/heads/main/v.txt
 https://cdn.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt
 
 # 源:Barabama/FreeNodes-datiya.
-https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/datiya.yaml
+# https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/datiya.yaml
 
 # 源:Au1rxx/free-vpn-subscriptions.
 # https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt
