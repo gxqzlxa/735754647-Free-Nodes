@@ -9,8 +9,9 @@
 # 源:ermaozi/get_subscribe.
 # https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
 
-# 源:free18/v2ray.
-https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
+# 源:ripaojiedian/freenode.
+# https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
+https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
 
 # 源:chengaopan/AutoMergePublicNodes.
 # https://raw.githubusercontent.com/chengaopan/AutoMergePublicNodes/refs/heads/master/list.txt
