@@ -10,7 +10,7 @@
 # https://raw.githubusercontent.com/ermaozi/get_subscribe/main/subscribe/v2ray.txt
 
 # 源:ripaojiedian/freenode.
-# https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
+https://raw.githubusercontent.com/ripaojiedian/freenode/main/clash
 # https://raw.githubusercontent.com/ripaojiedian/freenode/main/sub
 
 # 源:chengaopan/AutoMergePublicNodes.
@@ -20,7 +20,7 @@
 # https://raw.githubusercontent.com/ShatakVPN/ConfigForge-V2Ray/main/configs/all.txt
 
 # 源:shaoyouvip/free.
-# https://cdn.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt
+https://cdn.jsdelivr.net/gh/shaoyouvip/free@main/base64.txt
 
 # 源:Barabama/FreeNodes-datiya.
 https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/datiya.yaml
@@ -29,14 +29,14 @@ https://raw.githubusercontent.com/Barabama/FreeNodes/refs/heads/main/nodes/datiy
 # https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/v2ray-base64.txt
 
 # 源:zhuhaiuk/free-nodes.
-# https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
+githubhttps://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/clash_config.yaml
 # https://raw.githubusercontent.com/zhuhaiuk/free-nodes/main/nodes.txt
 
 # 源:Pawdroid/Free-servers.
-# https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
+https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub
 
 # 源:sunmiao4458/free-proxy-airport.
-# https://raw.githubusercontent.com/sunmiao4458/free-proxy-airport/main/output/clash.yaml
+https://raw.githubusercontent.com/sunmiao4458/free-proxy-airport/main/output/clash.yaml
 
 # 源:https://www.v2nodes.com/.
 # V2Nodes rotates its public subscription key. The landing page is resolved
